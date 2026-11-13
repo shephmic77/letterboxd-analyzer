@@ -266,3 +266,7 @@ Its purpose is to demonstrate practical experience with:
 - Model evaluation
 - Interactive application development
 - Version control and project documentation
+
+## License
+
+Code is released under the [MIT License](LICENSE). Data from outside sources keeps its original terms.
