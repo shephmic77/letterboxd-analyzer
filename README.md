@@ -2,6 +2,8 @@
 
 An interactive Streamlit application for analyzing personal Letterboxd viewing history, rating behavior, movie preferences, and viewing patterns.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=letterboxd)
+
 The project takes a standard Letterboxd ZIP export and turns it into an interactive dashboard with exploratory data analysis, visualizations, and a simple machine learning model for predicting personal movie ratings.
 
 ## Project Overview
